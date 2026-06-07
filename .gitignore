@@ -1,0 +1,6 @@
+__pycache__/
+.venv
+.dev
+.ipynb_checkpoints
+.ruff_cache
+mlartifacts

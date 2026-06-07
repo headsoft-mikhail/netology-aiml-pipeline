@@ -1,0 +1,32 @@
+[project]
+name = "ML-template"
+version = "0.1.0"
+description = "Template ML project"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "kaggle",
+    "requests",
+    "pandas",
+    "numpy",
+    "seaborn",
+    "matplotlib",
+    "scikit-learn",
+    "mlflow",
+    "optuna",
+    "ipykernel",
+    "apache-airflow",
+]
+
+[dependency-groups]
+dev = [
+    "notebook",
+    "ty",
+    "ruff",
+    "auto-typing-final",
+]
+
+[tool.ty.src]
+exclude = [
+    "**/*.ipynb",
+]
